@@ -1,7 +1,7 @@
 'use strict';
 if (location.protocol === 'file:') {
-  for (const a of document.querySelectorAll('#pobierz,.pakiet')) {
-    a.href = '../GW2-PL-2.2.zip';
+  for (const a of document.querySelectorAll('a[download]')) {
+    a.href = '../' + a.download;
   }
 }
 const kopiuj = document.querySelector('#kopiuj');
