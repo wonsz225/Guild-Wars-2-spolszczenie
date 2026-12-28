@@ -1,39 +1,44 @@
 # Guild Wars 2 po polsku
 
-**[Pobierz instalator 2.4.2 dla Windows x64 (EXE, 146,1 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/GW2-PL-2.4.2-Instalator.exe)** · [Strona projektu](https://wonsz225.github.io/Guild-Wars-2-spolszczenie/) · [Wszystkie wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases)
+**[Pobierz instalator 2.4.3 dla Windows x64 (EXE, 146,4 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/GW2-PL-2.4.3-Instalator.exe)** · [Strona projektu](https://wonsz225.github.io/Guild-Wars-2-spolszczenie/) · [Wszystkie wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases)
 
-Fanowskie tłumaczenie interfejsu, dialogów, zadań i opisów. Moduł **Polski 2.4.2 (nazwy EN)** tłumaczy lokalnie. W paczce są słowniki, model i środowisko Python. Nie musisz podawać klucza API.
+Fanowskie tłumaczenie interfejsu, dialogów, zadań i opisów. Moduł **Polski 2.4.3 (nazwy EN)** tłumaczy lokalnie. W paczce są słowniki, model i środowisko Python. Nie musisz podawać klucza API.
 
 ## Instalacja
 
-1. Zamknij grę i tłumacza. Do działania spolszczenia potrzebujesz [Nexus od Raidcore](https://raidcore.gg/gw2/nexus) i [Text Translator od Ideki](https://github.com/ideka/text-translator-public/releases/latest) w wersji 0.2.0 lub nowszej. Te dodatki instaluje się osobno. Jeśli już masz oba, przejdź do kroku 2.
-2. [Pobierz instalator](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/GW2-PL-2.4.2-Instalator.exe). Plik EXE jest niepodpisany. Porównaj wynik polecenia `Get-FileHash .\GW2-PL-2.4.2-Instalator.exe -Algorithm SHA256` z [sumą SHA-256](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/SHA256.txt). Instalator wymaga .NET Framework 4.8 oraz około 350 MiB wolnego miejsca.
-3. Uruchom instalator, sprawdź ścieżkę lub wskaż plik `Gw2-64.exe` i wybierz **Zainstaluj**. W Steam znajdziesz folder gry przez **Zarządzaj → Przeglądaj pliki lokalne**.
-4. Ustaw w grze język tekstów **English**. W Nexus włącz **Text Translator**. Na karcie **Modules** wybierz **Polski 2.4.2 (nazwy EN)**, uruchom moduł i włącz wyświetlanie tłumaczeń.
+Instalator 2.4.3 zawiera pełny moduł i pobiera brakujące dodatki. Przy aktualizacji zachowuje Twoje poprawki i ustawienia liter. [Pobierz instrukcję instalacji](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/INSTRUKCJA_2.4.3.txt).
+
+1. Zamknij grę i tłumacza. [Pobierz instalator](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/GW2-PL-2.4.3-Instalator.exe) i sprawdź jego [sumę SHA-256](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/SHA256.txt) poleceniem `Get-FileHash .\GW2-PL-2.4.3-Instalator.exe -Algorithm SHA256`. Plik jest niepodpisany. Wymaga .NET Framework 4.8 i 400 MiB wolnego miejsca.
+2. Uruchom instalator i sprawdź folder gry lub wskaż `Gw2-64.exe`. W Steam wybierz **Zarządzaj → Przeglądaj pliki lokalne**.
+3. Zostaw zaznaczone **Pobierz i zainstaluj brakujące dodatki z GitHuba** i kliknij **Zainstaluj**. Kreator pobierze tylko brakujące pliki z oficjalnych wydań [Nexus 2026.12.8.1165](https://github.com/RaidcoreGG/Nexus/releases/tag/v2026.12.8.1165) i [Text Translator 0.2.0](https://github.com/ideka/text-translator-public/releases/tag/v0.2.0), do 14,4 MiB. Przed instalacją sprawdzi rozmiar i SHA-256 każdego pliku.
+4. Uruchom grę, zapoznaj się z warunkami Nexus i ustaw język tekstów na **English**. Otwórz Nexus (**Ctrl+O**) i włącz **Text Translator**. Na karcie **Modules** wybierz **Polski 2.4.3 (nazwy EN)**, uruchom moduł i włącz tłumaczenia.
 5. Otwórz ekwipunek klawiszem **I**. Nagłówek powinien brzmieć „Ekwipunek”. W razie potrzeby użyj **Refresh Now**.
+
+Jeżeli wystąpi konflikt, sprawdź, do jakiego dodatku należy istniejąca biblioteka. Odznacz pobieranie, aby zainstalować sam moduł PL bez internetu. Do jego działania są wymagane Nexus i Text Translator w wersji 0.2.0 lub nowszej.
 
 Przy aktualizacji instalator przenosi poprzedni moduł wraz z pamięcią podręczną do `Kopie_GW2_PL` w folderze gry. Zachowuje pliki `PL\poprawki.json` i `PL\znaki.txt`. Nowy moduł otrzymuje własną bazę startową. Instalator nie zastępuje bibliotek Nexus ani Text Translator.
 
 ## Instalacja ręczna
 
-Wybierz jeden wariant. Przed ręczną aktualizacją skopiuj cały folder modułu poza `addons`.
+Do ręcznej instalacji potrzebujesz osobno [Nexus](https://raidcore.gg/gw2/nexus) i [Text Translator](https://github.com/ideka/text-translator-public/releases/latest). Wybierz jeden wariant ZIP. Przed ręczną aktualizacją skopiuj cały folder modułu poza `addons`.
 
 | Plik | Kiedy wybrać |
 | --- | --- |
-| [Aktualizacja z 2.4 lub 2.4.1 (ZIP, 15,1 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/GW2-PL-2.4.2-aktualizacja.zip) | Chcesz zachować dotychczasowy `cache.db`. Postępuj zgodnie z plikiem `AKTUALIZACJA.txt`. |
-| [Pełny moduł (ZIP, 146,0 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/GW2-PL-2.4.2.zip) | Chcesz skopiować pliki samodzielnie. Instrukcja jest w `Dokumentacja\INSTRUKCJA_PL.txt`. |
+| [Aktualizacja z 2.4, 2.4.1 lub 2.4.2 (ZIP, 15,1 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/GW2-PL-2.4.3-aktualizacja.zip) | Chcesz zachować dotychczasowy `cache.db`. Postępuj zgodnie z plikiem `AKTUALIZACJA.txt`. |
+| [Pełny moduł (ZIP, 146,4 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/GW2-PL-2.4.3.zip) | Chcesz skopiować pliki samodzielnie. Instrukcja jest w `Dokumentacja\INSTRUKCJA_PL.txt`. |
 
-## Co zmieniło się w 2.4.2
+## Co zmieniło się w 2.4.3
 
-Dodaliśmy instalator i sprawdziliśmy 1 877 wpisów z wersji 2.4. Zmieniło się 611 tekstów z tej listy i 145 powiązanych opisów, razem **756 wpisów**. Dla 23 niejasnych przypadków pozostał oryginał. Testy przeprowadziliśmy na kopiach modułu, bez rozgrywki w kliencie.
+Poprawiliśmy **4 636 wpisów** obejmujących 3 100 różnych tekstów. Zmiany dotyczą między innymi dialogów, celów wydarzeń, ekwipunku, opisów walki i wartości procentowych. Przywróciliśmy angielskie nazwy wybranych run i broni. 23 wpisy wymagają potwierdzenia kontekstu w grze i pozostają w oryginale. Testy przeprowadziliśmy na kopiach modułu, bez uruchamiania gry.
 
-[Instrukcja i raport](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/RAPORT_2.4.2.txt) · [Sumy SHA-256](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.2/SHA256.txt)
+[Raport dotyczący spolszczenia 2.4.3](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/RAPORT_2.4.3.txt) · [Sumy SHA-256 wszystkich plików wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.3/SHA256.txt)
 
 Przykładowy układ plików po instalacji
 
 ```text
 Guild Wars 2/
 ├── Gw2-64.exe
+├── d3d11.dll
 └── addons/
     ├── text_translator.dll
     └── text_translator/
