@@ -1,17 +1,17 @@
 # Guild Wars 2 po polsku
 
-**[Pobierz instalator 2.4.4 dla Windows x64 (EXE, 146,3 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/GW2-PL-2.4.4-Instalator.exe)** · [Strona projektu](https://wonsz225.github.io/Guild-Wars-2-spolszczenie/) · [Wszystkie wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases)
+**[Pobierz instalator 2.5 dla Windows x64 (EXE, 147,2 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/GW2-PL-2.5-Instalator.exe)** · [Strona projektu](https://wonsz225.github.io/Guild-Wars-2-spolszczenie/) · [Wszystkie wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases)
 
-Fanowskie tłumaczenie interfejsu, dialogów, zadań i opisów. Moduł **Polski 2.4.4 (nazwy EN)** tłumaczy lokalnie. W paczce są słowniki, model i środowisko Python. Nie musisz podawać klucza API.
+Fanowskie tłumaczenie interfejsu, dialogów, zadań i opisów. Moduł **Polski 2.5 (nazwy EN)** tłumaczy lokalnie. W paczce są słowniki, model i środowisko Python. Nie musisz podawać klucza API.
 
 ## Instalacja
 
-Instalator 2.4.4 zawiera pełny moduł i pobiera brakujące dodatki. Przy aktualizacji zachowuje Twoje poprawki i ustawienia liter. [Pobierz instrukcję instalacji](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/INSTRUKCJA_2.4.4.txt).
+Instalator 2.5 zawiera pełny moduł i pobiera brakujące dodatki. Przy aktualizacji zachowuje Twoje poprawki i ustawienia liter. [Pobierz instrukcję instalacji](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/INSTRUKCJA_2.5.txt).
 
-1. Zamknij grę i tłumacza. [Pobierz instalator](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/GW2-PL-2.4.4-Instalator.exe) i sprawdź jego [sumę SHA-256](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/SHA256.txt) poleceniem `Get-FileHash .\GW2-PL-2.4.4-Instalator.exe -Algorithm SHA256`. Plik jest niepodpisany. Wymaga .NET Framework 4.8 i 400 MiB wolnego miejsca.
+1. Zamknij grę i tłumacza. [Pobierz instalator](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/GW2-PL-2.5-Instalator.exe) i sprawdź jego [sumę SHA-256](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/SHA256.txt) poleceniem `Get-FileHash .\GW2-PL-2.5-Instalator.exe -Algorithm SHA256`. Plik jest niepodpisany. Wymaga .NET Framework 4.8 i 400 MiB wolnego miejsca.
 2. Uruchom instalator i sprawdź folder gry lub wskaż `Gw2-64.exe`. W Steam wybierz **Zarządzaj → Przeglądaj pliki lokalne**.
 3. Zostaw zaznaczone **Pobierz i zainstaluj brakujące dodatki z GitHuba** i kliknij **Zainstaluj**. Kreator pobierze tylko brakujące pliki z oficjalnych wydań [Nexus 2026.12.8.1165](https://github.com/RaidcoreGG/Nexus/releases/tag/v2026.12.8.1165) i [Text Translator 0.2.0](https://github.com/ideka/text-translator-public/releases/tag/v0.2.0), do 14,4 MiB. Przed instalacją sprawdzi rozmiar i SHA-256 każdego pliku.
-4. Uruchom grę, zapoznaj się z warunkami Nexus i ustaw język tekstów na **English**. Otwórz Nexus (**Ctrl+O**) i włącz **Text Translator**. Na karcie **Modules** wybierz **Polski 2.4.4 (nazwy EN)**, uruchom moduł i włącz tłumaczenia.
+4. Uruchom grę, zapoznaj się z warunkami Nexus i ustaw język tekstów na **English**. Otwórz Nexus (**Ctrl+O**) i włącz **Text Translator**. Na karcie **Modules** wybierz **Polski 2.5 (nazwy EN)**, uruchom moduł i włącz tłumaczenia.
 5. Otwórz ekwipunek klawiszem **I**. Nagłówek powinien brzmieć „Ekwipunek”. W razie potrzeby użyj **Refresh Now**.
 
 Jeżeli wystąpi konflikt, sprawdź, do jakiego dodatku należy istniejąca biblioteka. Odznacz pobieranie, aby zainstalować sam moduł PL bez internetu. Do jego działania są wymagane Nexus i Text Translator w wersji 0.2.0 lub nowszej.
@@ -24,14 +24,14 @@ Do ręcznej instalacji potrzebujesz osobno [Nexus](https://raidcore.gg/gw2/nexus
 
 | Plik | Kiedy wybrać |
 | --- | --- |
-| [Aktualizacja z 2.4.3 (ZIP, 15,1 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/GW2-PL-2.4.4-aktualizacja.zip) | Chcesz zachować dotychczasowy `cache.db`. Postępuj zgodnie z plikiem `AKTUALIZACJA.txt`. |
-| [Pełny moduł (ZIP, 146,2 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/GW2-PL-2.4.4.zip) | Chcesz skopiować pliki samodzielnie. Instrukcja jest w `Dokumentacja\INSTRUKCJA_PL.txt`. |
+| [Aktualizacja z 2.4.4 (ZIP, 15,2 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/GW2-PL-2.5-aktualizacja.zip) | Chcesz zachować dotychczasowy `cache.db`. Postępuj zgodnie z plikiem `AKTUALIZACJA.txt`. |
+| [Pełny moduł (ZIP, 147,1 MiB)](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/GW2-PL-2.5.zip) | Chcesz skopiować pliki samodzielnie. Instrukcja jest w `Dokumentacja\INSTRUKCJA_PL.txt`. |
 
-## Co zmieniło się w 2.4.4
+## Co zmieniło się w 2.5
 
-W wersji 2.4.4 poprawiliśmy **4 695 wpisów** obejmujących 2 802 różne teksty. Przeredagowaliśmy dialogi, wpisy w kronice i biografie postaci. Doprecyzowaliśmy, na kogo działają umiejętności i jakie dają efekty. W torbach są teraz „miejsca” zamiast „szczelin”. 23 wpisy wymagają potwierdzenia kontekstu w grze i pozostają w oryginale. Testy przeprowadziliśmy na kopiach modułu, bez uruchamiania gry.
+W wersji 2.5 poprawiliśmy **10 532 wpisy** obejmujące 7 092 różne teksty. Przeredagowaliśmy dialogi, listy i wpisy w kronice. W opisach umiejętności doprecyzowaliśmy zasięg ataków, czas działania efektów i liczbę ładunków. Ujednoliciliśmy też nazwy na pasku umiejętności i w podpowiedziach. 23 wpisy wymagają potwierdzenia kontekstu w grze i pozostają w oryginale. Testy przeprowadziliśmy na kopiach modułu, bez uruchamiania gry.
 
-[Raport dotyczący spolszczenia 2.4.4](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/RAPORT_2.4.4.txt) · [Sumy SHA-256 wszystkich plików wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.4.4/SHA256.txt)
+[Raport dotyczący spolszczenia 2.5](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/RAPORT_2.5.txt) · [Sumy SHA-256 wszystkich plików wydania](https://github.com/wonsz225/Guild-Wars-2-spolszczenie/releases/download/v2.5/SHA256.txt)
 
 Przykładowy układ plików po instalacji
 
